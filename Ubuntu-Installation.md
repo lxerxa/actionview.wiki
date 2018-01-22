@@ -30,11 +30,15 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 执行配置脚本：  
 >sh config.sh  
   
-修改数据库连接参数，在拷贝后的.env文件中：  
+修改数据库连接参数，在拷贝后的.env文件中，示例如下：  
 >cp .env.example .env  
+>DB_HOST=127.0.0.1  
+>DB_DATABASE=actionviewdb  
+>DB_DATAUSERNAME=actionview 
+>DB_PASSWORD=secret  
   
 执行db数据初始化脚本：  
->mongorestore -h 127.0.0.1 -u username -p secret -d dbname --drop ./dbdata  
+>mongorestore -h 127.0.0.1 -u actionview -p secret -d actionviewdb --drop ./dbdata  
   
 配置Apache：  
 > DocumentRoot /var/www/actionview/public  
