@@ -12,6 +12,5 @@ sudo apt-get install libapache2-mod-php7.0
 安装mongodb。  
 sudo apt-get install mongodb  
   
-安装完成后,测试mongodb是否安装成功  
-root@ubuntu:/# mongo -version  
-root@ubuntu:/# mongo  
+安装完成后，测试mongodb是否安装成功，创建数据库和用户，如下图  
+![](https://github.com/lxerxa/actionview/blob/master/public/mongo-db-user.png)  
