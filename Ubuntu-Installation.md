@@ -51,3 +51,18 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 ## step 6
 安装完成，祝好运！  
 访问系统，管理员登录：user: admin@action.view, password: actionview  
+## step 7
+邮件通知配置，如果不需要可忽略此步骤。  
+
+在.env文件里配置参数：  
+>MAIL_DRIVER=smtp
+>MAIL_HOST=mailtrap.io
+>MAIL_PORT=2525
+>MAIL_USERNAME=null
+>MAIL_PASSWORD=null
+>MAIL_ENCRYPTION=null
+>MAIL_ADDRESS=xxxxx@actionview.cn
+>HTTP_HOST=wwww.actionview.cn  
+
+crontab里添加：  
+>* * * * * php /var/www/actionview/artisan schedule:run >> /dev/null 2>&1  
