@@ -45,5 +45,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 > &lt;/Directory&gt;  
   
 重新启动Apache：  
-service apache2 stop  
-service apache2 start  
+>service apache2 stop  
+>service apache2 start  
+## step 6
+安装完成，访问系统， 管理员登录：user: admin@action.view, password: actionview  
