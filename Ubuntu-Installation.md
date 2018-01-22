@@ -12,7 +12,7 @@ sudo apt-get install libapache2-mod-php7.0
 安装mongodb：  
 sudo apt-get install mongodb  
   
-安装完成后，测试mongodb是否安装成功，创建数据库和用户，如下图：  
+安装完成后，测试mongodb是否安装成功，创建数据库和用户，示例如下图：  
 ![](https://github.com/lxerxa/actionview/blob/master/public/mongo-db-user.png)  
 ## step 4
 全局安装composer：  
@@ -44,4 +44,6 @@ mongorestore -h 127.0.0.1 -u username -p secret -d dbname --drop ./dbdata
 > &emsp;AllowOverride All  
 > &lt;/Directory&gt;  
   
-重新启动Apache。
+重新启动Apache：  
+service apache2 stop  
+service apache2 start  
