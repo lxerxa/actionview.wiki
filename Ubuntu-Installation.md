@@ -32,9 +32,10 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
   
 修改数据库连接参数，在拷贝后的.env文件中，示例如下：  
 >cp .env.example .env  
+  
 >DB_HOST=127.0.0.1  
 >DB_DATABASE=actionviewdb  
->DB_DATAUSERNAME=actionview 
+>DB_DATAUSERNAME=actionview  
 >DB_PASSWORD=secret  
   
 执行db数据初始化脚本：  
@@ -58,14 +59,14 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 ## step 7
 邮件通知配置，如不需要可忽略此步骤。  
 
-在.env文件里配置参数：  
+在.env文件里配置参数，示例如下：  
 >MAIL_DRIVER=smtp  
->MAIL_HOST=mailtrap.io  
->MAIL_PORT=2525  
->MAIL_USERNAME=null  
->MAIL_PASSWORD=null  
->MAIL_ENCRYPTION=null  
->MAIL_ADDRESS=xxxxx@actionview.cn  
+>MAIL_HOST=smpt.126.com 
+>MAIL_PORT=465  
+>MAIL_USERNAME=xxx  
+>MAIL_PASSWORD=xxx  
+>MAIL_ENCRYPTION=ssl  
+>MAIL_ADDRESS=xxx@actionview.cn  
 >HTTP_HOST=wwww.actionview.cn  
 
 crontab里添加：  
