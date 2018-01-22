@@ -15,7 +15,7 @@ sudo apt-get install mongodb
 安装完成后，测试mongodb是否安装成功，创建数据库和用户，如下图  
 ![](https://github.com/lxerxa/actionview/blob/master/public/mongo-db-user.png)  
 ## step 4
-安装php composer
+安装php composer  
 curl -sS https://getcomposer.org/installer | php  
 mv composer.phar /usr/local/bin/composer  
   
