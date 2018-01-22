@@ -45,6 +45,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 > &lt;/Directory&gt;  
   
 重新启动Apache：  
+>a2enmod rewrite  
 >service apache2 stop  
 >service apache2 start  
 ## step 6
