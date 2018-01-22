@@ -27,8 +27,13 @@ git clone https://github.com/lxerxa/actionview.git actionview
 cd actionview  
 composer install  
 
-执行配置脚本：
+执行配置脚本：  
 sh config.sh  
   
 修改数据库连接参数，在拷贝后的.env文件中：  
 cp .env.example .env  
+  
+执行db数据初始化脚本：  
+mongorestore -h 127.0.0.1 -u username -p secret -d dbname --drop ./dbdata  
+  
+配置Apache：  
