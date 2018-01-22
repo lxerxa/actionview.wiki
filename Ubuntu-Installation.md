@@ -65,4 +65,4 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 >HTTP_HOST=wwww.actionview.cn  
 
 crontab里添加：  
->* * * * * php /var/www/actionview/artisan schedule:run >> /dev/null 2>&1  
+>\* \* \* \* \* php /var/www/actionview/artisan schedule:run >> /dev/null 2>&1  
