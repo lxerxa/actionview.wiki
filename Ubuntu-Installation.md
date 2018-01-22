@@ -66,7 +66,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 >MAIL_USERNAME=xxx  
 >MAIL_PASSWORD=xxx  
 >MAIL_ENCRYPTION=ssl  
->MAIL_ADDRESS=xxx@actionview.cn  
+>MAIL_ADDRESS=xxx@126.com  
 >HTTP_HOST=wwww.actionview.cn  
 
 crontab里添加：  
