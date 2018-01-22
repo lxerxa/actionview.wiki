@@ -37,3 +37,11 @@ cp .env.example .env
 mongorestore -h 127.0.0.1 -u username -p secret -d dbname --drop ./dbdata  
   
 配置Apache：  
+> DocumentRoot /var/www/actionview/public  
+> &lt;Directory /var/www/actionview/public&gt;  
+> &emsp;Options FollowSymLinks  
+> &emsp;Order deny,allow  
+> &emsp;AllowOverride All  
+> &lt;/Directory&gt;  
+  
+重新启动Apache。
