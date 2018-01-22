@@ -68,4 +68,4 @@ crontab里添加：
 >\* \* \* \* \* php /var/www/actionview/artisan schedule:run >> /dev/null 2>&1  
   
 重新启动cron服务：  
-> service crond restart  
+> service cron restart  
