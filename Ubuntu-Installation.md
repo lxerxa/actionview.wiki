@@ -55,13 +55,13 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 >service apache2 start  
 ## step 6
 安装完成，祝好运！  
-访问系统，管理员登录：user: admin@action.view, password: actionview  
+访问系统：http://xxx.xxx.xxx.xxx，管理员登录：user: admin@action.view, password: actionview  
 ## step 7
 邮件通知配置，如不需要可忽略此步骤。  
 
 在.env文件里配置参数，示例如下：  
 >MAIL_DRIVER=smtp  
->MAIL_HOST=smpt.126.com 
+>MAIL_HOST=smpt.126.com  
 >MAIL_PORT=465  
 >MAIL_USERNAME=xxx  
 >MAIL_PASSWORD=xxx  
