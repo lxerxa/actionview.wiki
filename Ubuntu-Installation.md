@@ -35,7 +35,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
   
 >DB_HOST=127.0.0.1  
 >DB_DATABASE=actionviewdb  
->DB_DATAUSERNAME=actionview  
+>DB_USERNAME=actionview  
 >DB_PASSWORD=secret  
   
 执行db数据初始化脚本：  
