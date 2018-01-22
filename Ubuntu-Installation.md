@@ -55,14 +55,17 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 邮件通知配置，如果不需要可忽略此步骤。  
 
 在.env文件里配置参数：  
->MAIL_DRIVER=smtp
->MAIL_HOST=mailtrap.io
->MAIL_PORT=2525
->MAIL_USERNAME=null
->MAIL_PASSWORD=null
->MAIL_ENCRYPTION=null
->MAIL_ADDRESS=xxxxx@actionview.cn
+>MAIL_DRIVER=smtp  
+>MAIL_HOST=mailtrap.io  
+>MAIL_PORT=2525  
+>MAIL_USERNAME=null  
+>MAIL_PASSWORD=null  
+>MAIL_ENCRYPTION=null  
+>MAIL_ADDRESS=xxxxx@actionview.cn  
 >HTTP_HOST=wwww.actionview.cn  
 
 crontab里添加：  
 >\* \* \* \* \* php /var/www/actionview/artisan schedule:run >> /dev/null 2>&1  
+  
+重新启动cron服务：  
+> service crond restart  
