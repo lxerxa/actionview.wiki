@@ -67,7 +67,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 >MAIL_PASSWORD=xxx  
 >MAIL_ENCRYPTION=ssl  
 >MAIL_ADDRESS=xxx@126.com  
->HTTP_HOST=www.actionview.cn  
+>HTTP_HOST=http://www.actionview.cn  
 
 crontab里添加：  
 >\* \* \* \* \* php /var/www/actionview/artisan schedule:run >> /dev/null 2>&1  
