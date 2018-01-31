@@ -26,8 +26,8 @@ http://xx.xx.xx.xx:8080
 >cd actionview/docker  
 >docker build ./db -t lxerxa/actionviewdb:latest  
 >docker build ./web -t lxerxa/actionview:latest
-### 1.3 启动容器
+### 1.4 启动容器
 >docker run --name actionviewdb -v ./data/db:/data -d lxerxa/actionviewdb:latest  
 >docker run --name actionview -p 8080:80 --link actionviewdb:db -v ./data/uploads:/var/www/actionview/storage/app -d lxerxa/actionview:latest
-### 1.4 访问
+### 1.5 访问
 >http://xx.xx.xx.xx:8080
