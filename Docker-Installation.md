@@ -3,8 +3,8 @@
 ### 1.2 下载代码
 >git clone https://github.com/lxerxa/actionview actionview
 ## 1.3 启动容器
-### cd actionview/docker  
-### docker-compose up  
+>cd actionview/docker  
+>docker-compose up  
 ## 1.4 访问
 >http://xx.xx.xx.xx:8080
 ## Method 2 - docker image
