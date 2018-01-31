@@ -1,7 +1,7 @@
 ## Method 1 - docker-compose
 ### 1.1 安装docker-compose
 ### 1.2 下载代码
->git clone https://github.com/lxerxa/actionview actionview
+>git clone https://github.com/lxerxa/actionview.git actionview
 ## 1.3 启动容器
 >cd actionview/docker  
 >docker-compose up  
@@ -21,7 +21,7 @@ http://xx.xx.xx.xx:8080
 ## Method 3 - build image
 ### 1.1 安装docker
 ### 1.2 下载代码
->git clone https://github.com/lxerxa/actionview actionview
+>git clone https://github.com/lxerxa/actionview.git actionview
 ### 1.3 build镜像
 >cd actionview/docker  
 >docker build ./db -t lxerxa/actionviewdb:latest  
