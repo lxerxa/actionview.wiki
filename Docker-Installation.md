@@ -4,6 +4,7 @@
 >git clone https://github.com/lxerxa/actionview.git actionview
 ## 1.3 启动容器
 >cd actionview/docker  
+>chmod -R 777 ./data 
 >docker-compose up  
 ## 1.4 访问
 >http://xx.xx.xx.xx:8080  
