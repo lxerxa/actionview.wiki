@@ -5,3 +5,6 @@
 >cd actionview/docker  
 >chmod -R 777 ./data  
 >docker-compose up  
+### 4 访问
+>http://xx.xx.xx.xx:8080  
+>管理员登录：user: admin@action.view, password: actionview
