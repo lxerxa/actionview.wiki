@@ -13,7 +13,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 >apt-get install mongodb  
   
 安装完成后，测试mongodb是否安装成功，创建数据库和用户，示例如下图：  
-![](https://github.com/lxerxa/actionview/blob/master/public/mongo-db-user.png)  
+![](http://actionview.cn/mongo-db-user.png)  
 ## step 4
 全局安装composer：  
 >curl -sS https://getcomposer.org/installer | php  
