@@ -3,6 +3,7 @@
 >git clone https://github.com/lxerxa/actionview.git actionview
 ### 3 启动容器
 >cd actionview/docker  
+>mkdir data && mkdir data/db && mkdir data/uploads  
 >chmod -R 777 ./data  
 >docker-compose up  
 ### 4 访问
