@@ -1,6 +1,6 @@
 ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源  
 ## step 1
-安装Apache：  
+安装Apache和zip：  
 >apt-get install apache2 zip
 ## step 2
 安装php以及相关组件。php建议安装7.0，大于等于5.5.9其他版本也可以  
