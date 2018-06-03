@@ -57,7 +57,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 安装完成，祝好运！  
 访问系统：http://xxx.xxx.xxx.xxx，管理员登录：user: admin@action.view, password: actionview  
 ## step 6
-先不要着急，再做最后一步完善吧，以便后来的mail通知和燃尽图展示提供数据。  
+先不要着急，再做最后一步配置，以便能发mail通知和为燃尽图展示提供数据。  
 
 crontab里添加：  
 >\* \* \* \* \* php /var/www/actionview/artisan schedule:run >> /dev/null 2>&1  
