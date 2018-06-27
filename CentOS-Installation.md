@@ -47,7 +47,7 @@ CentOS 7.5.1804，php7.0，root用户为例, 建议使用阿里云镜像源
 
 > &lt;Directory /var/www/actionview/public&gt;   
 > &emsp;Order deny,allow  
-> &emsp;Allow from all 
+> &emsp;Allow from all  
 > &emsp;AllowOverride All  
 > &lt;/Directory&gt;  
   
