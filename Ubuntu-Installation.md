@@ -2,6 +2,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
 ## step 1
 更新软件源列表地址  
 > apt-get update  
+
 安装Apache：  
 >apt-get install apache2
 ## step 2
