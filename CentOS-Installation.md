@@ -12,7 +12,8 @@ CentOS 7.5.1804，php7.0，root用户为例
 ## step 4
 安装mongodb：  
 >yum install mongodb-server  
-启动mongodb：
+
+启动mongodb：  
 >service mongod start
   
 安装完成后，测试mongodb(>=2.6.12)是否安装成功，创建数据库和用户，示例如下图：  
