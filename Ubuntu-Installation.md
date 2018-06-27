@@ -15,6 +15,9 @@ ubuntu 16.04，php7.0，root用户为例
 ## step 3
 安装mongodb：  
 >apt-get install mongodb  
+
+启动MongoDB：  
+>service mongodb start
   
 安装完成后，测试mongodb是否安装成功，创建数据库和用户，示例如下图：  
 ![](http://actionview.cn/mongo-db-user.png)  
