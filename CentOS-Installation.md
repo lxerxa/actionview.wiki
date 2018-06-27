@@ -10,14 +10,12 @@ CentOS 7.5.1804，php7.0，root用户为例, 建议使用阿里云镜像源
 ## step 3
 安装php以及相关组件。php建议安装7.0
 >yum -y install php70w php70w-mbstring php70w-gd php70w-mcrypt php70w-curl php70w-dom php70w-ldap php70w-pecl-mongodb php70w-mysql  
-
-安装apache的php解析组件：  
->apt-get install libapache2-mod-php7.0
 ## step 3
 安装mongodb：  
->apt-get install mongodb  
+>yum install mongodb-server  
+>service mongod start
   
-安装完成后，测试mongodb是否安装成功，创建数据库和用户，示例如下图：  
+安装完成后，测试mongodb(2.6.12)是否安装成功，创建数据库和用户，示例如下图：  
 ![](http://actionview.cn/mongo-db-user.png)  
 ## step 4
 下载程序：  
