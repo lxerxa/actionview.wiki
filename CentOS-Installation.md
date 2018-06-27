@@ -1,6 +1,6 @@
 CentOS 7.5.1804，php7.0，root用户为例
 ## step 1
-使用EPEL源安装:
+使用EPEL源或Webtatic源安装:
 >rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm  
 >rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 ## step 2
