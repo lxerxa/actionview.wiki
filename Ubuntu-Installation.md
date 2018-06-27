@@ -25,7 +25,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
   
 安装依赖：  
 >cd actionview  
->cp composer.phar /usr/bin  
+>cp composer.phar /usr/bin/composer  
 >composer install --no-dev  
 
 执行配置脚本：  
