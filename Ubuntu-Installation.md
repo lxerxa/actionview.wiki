@@ -44,6 +44,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
   
 配置Apache：  
 > DocumentRoot /var/www/actionview/public  
+
 > &lt;Directory /var/www/actionview/public&gt;  
 > &emsp;Options FollowSymLinks  
 > &emsp;Order deny,allow  
@@ -52,6 +53,7 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
   
 启用rewrite模块，重新启动Apache：  
 >a2enmod rewrite  
+
 >service apache2 stop  
 >service apache2 start  
 ## step 5
