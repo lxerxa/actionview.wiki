@@ -1,11 +1,10 @@
 ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源  
 ## step 1
-安装Apache和zip：  
->apt-get install apache2 zip
-## step 2
-更新软件源中的软件列表  
+更新软件源列表地址  
 > apt-get update  
-
+安装Apache：  
+>apt-get install apache2
+## step 2
 安装php以及相关组件。php建议安装7.0，>=5.5.9其他版本也可以  
 >apt-get install php7.0 php-mbstring php-gd php-mcrypt php-curl php-dom php-ldap php-mongodb  
 >如果安装php-ldap不成功，可将php-ldap改成php5-ldap或php7.0-ldap  
