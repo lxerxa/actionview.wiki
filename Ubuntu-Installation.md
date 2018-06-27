@@ -18,17 +18,14 @@ ubuntu 16.04，php7.0，root用户为例, 建议使用阿里云镜像源
   
 安装完成后，测试mongodb是否安装成功，创建数据库和用户，示例如下图：  
 ![](http://actionview.cn/mongo-db-user.png)  
-## step 4
-全局安装composer：  
->curl -sS https://getcomposer.org/installer | php  
->mv composer.phar /usr/local/bin/composer  
-  
+## step 4  
 下载程序：  
 >cd /var/www/  
 >git clone https://github.com/lxerxa/actionview.git actionview  
   
 安装依赖：  
 >cd actionview  
+>cp composer.phar /usr/bin  
 >composer install --no-dev  
 
 执行配置脚本：  
