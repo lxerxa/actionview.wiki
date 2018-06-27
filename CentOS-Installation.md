@@ -1,4 +1,4 @@
-CentOS 7.5.1804，php7.0，root用户为例, 建议使用阿里云镜像源  
+CentOS 7.5.1804，php7.0，root用户为例
 ## step 1
 使用EPEL源安装:
 >rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm  
@@ -14,7 +14,7 @@ CentOS 7.5.1804，php7.0，root用户为例, 建议使用阿里云镜像源
 >yum install mongodb-server  
 >service mongod start
   
-安装完成后，测试mongodb(2.6.12)是否安装成功，创建数据库和用户，示例如下图：  
+安装完成后，测试mongodb(>=2.6.12)是否安装成功，创建数据库和用户，示例如下图：  
 ![](http://actionview.cn/mongo-db-user.png)  
 ## step 5
 下载程序：  
