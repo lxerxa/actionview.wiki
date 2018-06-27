@@ -5,26 +5,25 @@ CentOS 7.5.1804，php7.0，root用户为例, 建议使用阿里云镜像源
 >rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 ## step 2
 安装Apache： 
->yum makecache
 >yum install httpd
 ## step 3
 安装php以及相关组件。php建议安装7.0
 >yum -y install php70w php70w-mbstring php70w-gd php70w-mcrypt php70w-curl php70w-dom php70w-ldap php70w-pecl-mongodb php70w-mysql  
-## step 3
+## step 4
 安装mongodb：  
 >yum install mongodb-server  
 >service mongod start
   
 安装完成后，测试mongodb(2.6.12)是否安装成功，创建数据库和用户，示例如下图：  
 ![](http://actionview.cn/mongo-db-user.png)  
-## step 4
+## step 5
 下载程序：  
 >cd /var/www/  
 >git clone https://github.com/lxerxa/actionview.git actionview  
   
 安装依赖：  
 >cd actionview  
->cp composer.phar /usr/bin/composer  
+>cp composer.phar /usr/local/bin/composer  
 >composer install --no-dev  
 
 执行配置脚本：  
@@ -42,21 +41,23 @@ CentOS 7.5.1804，php7.0，root用户为例, 建议使用阿里云镜像源
 >mongorestore -h 127.0.0.1 -u actionview -p secret -d actionviewdb --drop ./dbdata  
   
 配置Apache：  
+> LoadModule rewrite_module modules/mod_rewrite.so  
+
 > DocumentRoot /var/www/actionview/public  
-> &lt;Directory /var/www/actionview/public&gt;  
-> &emsp;Options FollowSymLinks  
+
+> &lt;Directory /var/www/actionview/public&gt;   
 > &emsp;Order deny,allow  
+> &emsp;Allow from all 
 > &emsp;AllowOverride All  
 > &lt;/Directory&gt;  
   
-启用rewrite模块，重新启动Apache：  
->a2enmod rewrite  
->service apache2 stop  
->service apache2 start  
-## step 5
+重新启动Apache：  
+>service httpd stop  
+>service httpd start  
+## step 6
 安装完成，祝好运！  
 访问系统：http://xxx.xxx.xxx.xxx，管理员登录：user: admin@action.view, password: actionview  
-## step 6
+## step 7
 先不要着急，再做最后一步配置，以便能发mail通知、为燃尽图展示提供数据、自动同步LDAP用户数据。  
 
 crontab里添加：  
