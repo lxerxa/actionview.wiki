@@ -11,7 +11,7 @@ ubuntu 16.04，php7.0，root用户为例
 >如果安装php-ldap不成功，可将php-ldap改成php5-ldap或php7.0-ldap  
 
 安装apache的php解析组件：  
->apt-get install libapache2-mod-php7.0
+>apt-get install -y libapache2-mod-php7.0
 ## step 2
 安装mongodb：  
 >apt-get install mongodb  
