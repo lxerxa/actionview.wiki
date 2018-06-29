@@ -4,15 +4,15 @@ ubuntu 16.04，php7.0，root用户为例
 > apt-get update  
 
 安装Apache：  
->apt-get install apache2
-## step 2
+>apt-get install -y apache2
+
 安装php以及相关组件。php建议安装7.0，>=5.5.9其他版本也可以  
->apt-get install php7.0 php-mbstring php-gd php-mcrypt php-curl php-dom php-ldap php-mongodb  
+>apt-get install -y php7.0 php-mbstring php-gd php-mcrypt php-curl php-dom php-ldap php-mongodb  
 >如果安装php-ldap不成功，可将php-ldap改成php5-ldap或php7.0-ldap  
 
 安装apache的php解析组件：  
 >apt-get install libapache2-mod-php7.0
-## step 3
+## step 2
 安装mongodb：  
 >apt-get install mongodb  
 
@@ -21,7 +21,7 @@ ubuntu 16.04，php7.0，root用户为例
   
 安装完成后，测试mongodb是否安装成功，创建数据库和用户，示例如下图：  
 ![](http://actionview.cn/mongo-db-user.png)  
-## step 4
+## step 3
 下载程序：  
 >cd /var/www/  
 >git clone https://github.com/lxerxa/actionview.git actionview  
@@ -59,10 +59,10 @@ ubuntu 16.04，php7.0，root用户为例
 
 >service apache2 stop  
 >service apache2 start  
-## step 5
+## step 4
 安装完成，祝好运！  
 访问系统：http://xxx.xxx.xxx.xxx，管理员登录：user: admin@action.view, password: actionview  
-## step 6
+## step 5
 先不要着急，再做最后一步配置，以便能发mail通知、为燃尽图展示提供数据、自动同步LDAP用户数据。  
 
 crontab里添加：  
