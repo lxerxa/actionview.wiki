@@ -10,14 +10,14 @@ CentOS 7.5.1804，php7.0，root用户为例
 安装php以及相关组件。php建议安装7.0
 >yum -y install php70w php70w-mbstring php70w-gd php70w-mcrypt php70w-curl php70w-dom php70w-ldap php70w-pecl-mongodb php70w-mysql  
 ## step 2
-安装mongodb：  
+安装mongodb(>=2.6.12)：  
 >yum install mongodb-server  
 
 启动mongodb：  
 >service mongod start
   
-安装完成后，测试mongodb(>=2.6.12)是否安装成功，创建数据库和用户，示例如下图：  
-![](http://actionview.cn/mongo-db-user.png)  
+创建数据库和用户：
+>mongo actionviewdb --eval "db.createUser({ user: 'actionview', pwd: 'secret', roles: [ { role: 'readWrite', db: 'actionviewdb' } ] });"  
 ## step 3
 下载程序：  
 >cd /var/www/  
