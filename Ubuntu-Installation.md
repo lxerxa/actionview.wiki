@@ -13,14 +13,14 @@ ubuntu 16.04，php7.0，root用户为例
 安装apache的php解析组件：  
 >apt-get install -y libapache2-mod-php7.0
 ## step 2
-安装mongodb：  
+安装mongodb(>=2.6.12)：  
 >apt-get install mongodb  
 
 启动mongodb：  
 >service mongodb start
   
-安装完成后，测试mongodb是否安装成功，创建数据库和用户，示例如下图：  
-![](http://actionview.cn/mongo-db-user.png)  
+创建数据库和用户:  
+>mongo actionviewdb --eval "db.createUser({ user: 'actionview', pwd: 'secret', roles: [ { role: 'readWrite', db: 'actionviewdb' } ] });"  
 ## step 3
 下载程序：  
 >cd /var/www/  
