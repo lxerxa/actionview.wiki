@@ -13,7 +13,7 @@ ubuntu 16.04，php7.0，root用户为例
 安装apache的php解析组件：  
 >apt-get install -y libapache2-mod-php7.0
 ## step 2
-安装mongodb(>=2.6.12)：  
+安装mongodb(>=2.6.10)：  
 >apt-get install mongodb  
 
 启动mongodb：  
