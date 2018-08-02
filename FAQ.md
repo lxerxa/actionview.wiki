@@ -55,3 +55,6 @@
 > A: 1. git pull 代码  
 > &emsp; 2. 执行安装脚本：sh config.sh  
 > &emsp; 3. 安装依赖：composer install --no-dev  
+
+> Q: _版本升级后浏览器页面js报错_  
+> A: 强制刷新浏览器页面或清除浏览器缓存。  
