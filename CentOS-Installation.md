@@ -11,7 +11,7 @@ CentOS 7.5.1804，php7.0，root用户为例
 >yum -y install php70w php70w-mbstring php70w-gd php70w-mcrypt php70w-curl php70w-dom php70w-ldap php70w-pecl-mongodb php70w-mysql  
 ## step 2
 安装mongodb(>=2.6.12)：  
->yum install mongodb-server  
+>yum -y install mongodb mongodb-server  
 
 启动mongodb：  
 >service mongod start
