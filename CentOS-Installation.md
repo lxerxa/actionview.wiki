@@ -25,7 +25,7 @@ CentOS 7.5.1804，php7.0，root用户为例
   
 安装依赖：  
 >cd actionview  
->cp composer.phar /usr/local/bin/composer  
+>cp composer.phar /usr/local/bin/composer (如果composer已安装请忽略此步)  
 >composer install --no-dev  
 
 执行配置脚本：  
