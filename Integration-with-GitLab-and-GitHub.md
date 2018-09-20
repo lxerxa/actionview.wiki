@@ -13,5 +13,11 @@
 >配置完成后测试连接是否成功。  
 
 提交代码格式：
->为问题提交代码，message格式有两种：xx-yy dddd, xx-yy-zz dddd。其中，xx: 项目健值，yy: 问题编号， zz: 动作ID（流程预览图可查看）, dddd: 描述文字。  
->例如：demo-320 description; demo-320-2001 description.
+>为问题提交代码，message格式有两种：  
+xx-yy dddd  
+xx-yy-zz dddd  
+其中，xx: 项目健值，yy: 问题编号， zz: 动作ID（流程预览图可查看）, dddd: 描述文字。  
+  
+>例如：  
+demo-320 description  
+demo-320-2001 description.
