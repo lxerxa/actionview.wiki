@@ -1,11 +1,15 @@
 配置webhook访问token： 
 >在ActionView侧 .env 文件里配置webhook访问token。  
->其中GitLab token: GITLAB_WEBHOOK_TOKEN; GitHub token: GITHUB_WEBHOOK_TOKEN。  
+>GitLab token: GITLAB_WEBHOOK_TOKEN  
+>GitHub token: GITHUB_WEBHOOK_TOKEN  
 
 配置webhook： 
 >在GitLab或GitHub侧配置webhook。  
 >gitlab url: http://xxxxx/api/api/webhook/gitlab/project/{project_key}   
 >github url: http://xxxxx/api/api/webhook/gitlab/project/{project_key}  
+
+>trigger请选择Push events。  
+
 >配置完成后测试连接是否成功。  
 
 提交代码格式：
