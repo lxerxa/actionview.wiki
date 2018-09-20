@@ -67,3 +67,6 @@
 
 > Q: _上传较大文件失败_  
 > A: 请修改php.ini配置文件中的post_max_size和upload_max_filesize, 然后重新启动Apache。
+
+> Q: _怎么配置和GitHub、GitLab集成_  
+> A: 参照文档 [https://github.com/lxerxa/actionview/wiki/Integration-with-GitLab-and-GitHub](https://github.com/lxerxa/actionview/wiki/Integration-with-GitLab-and-GitHub)
