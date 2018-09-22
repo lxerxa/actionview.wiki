@@ -70,3 +70,6 @@
 
 > Q: _怎么配置和GitHub、GitLab集成_  
 > A: 参照文档 [https://github.com/lxerxa/actionview/wiki/Integration-with-GitLab-and-GitHub](https://github.com/lxerxa/actionview/wiki/Integration-with-GitLab-and-GitHub)
+
+> Q: _firefox看板拖拽问题时被挂起了_  
+> A: 请升级firefox为最新版，firefox 62已解决此问题。
