@@ -83,8 +83,8 @@ server {
 }
 ```
 重新启动nginx和php-fpm：    
->service php-fpm stop  
->service php-fpm start  
+>service php7.0-fpm stop  
+>service php7.0-fpm start  
 >service nginx stop  
 >service nginx start  
 ## step 4
