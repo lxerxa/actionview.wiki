@@ -65,8 +65,8 @@
 > Q: _密码连续错误输入几次，该IP就被锁定了_  
 > A: 这是因为后台启用了“启用安全登录保护”功能，同一用户或同一IP 15分钟内连续 5 次尝试登录没有成功，该用户或该IP将被锁定，大约15分钟后请重试。新版本增加了可配置是否启用该功能，默认是未启用。  
 
-> Q: _上传较大文件失败_  
-> A: 请修改php.ini配置文件中的post_max_size和upload_max_filesize, 然后重新启动Apache。
+> Q: _Apache服务器用户上传较大文件失败_  
+> A: 请修改public/.htaccess配置文件中的post_max_size和upload_max_filesize。
 
 > Q: _怎么配置和GitHub、GitLab集成_  
 > A: 参照文档 [https://github.com/lxerxa/actionview/wiki/Integration-with-GitLab-and-GitHub](https://github.com/lxerxa/actionview/wiki/Integration-with-GitLab-and-GitHub)
