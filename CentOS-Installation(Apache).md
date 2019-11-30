@@ -1,6 +1,6 @@
 CentOS 7.5.1804，php7.0，root用户为例
 ## step 1
-使用EPEL源或Webtatic源安装:
+使用EPEL源和Webtatic源安装:
 >rpm -Uvh https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm  
 >rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 
@@ -10,7 +10,7 @@ CentOS 7.5.1804，php7.0，root用户为例
 安装php以及相关组件。php建议安装7.0
 >yum -y install php70w php70w-mbstring php70w-gd php70w-mcrypt php70w-curl php70w-dom php70w-ldap php70w-pecl-mongodb php70w-mysql  
 ## step 2
-安装mongodb(>=2.6.12)：  
+安装mongodb(>=3.0)：  
 >yum -y install mongodb mongodb-server  
 
 启动mongodb：  
