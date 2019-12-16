@@ -1,7 +1,5 @@
 ## 配置webhook访问token 
->在ActionView侧 .env 文件里配置webhook访问token。  
->GitLab token: GITLAB_WEBHOOK_TOKEN  
->GitHub token: GITHUB_WEBHOOK_TOKEN  
+>在ActionView侧，进入相应的项目，在 项目设置／外部用户里设置webhook访问token。   
 
 ## 配置webhook 
 >在GitLab或GitHub侧配置webhook。  
