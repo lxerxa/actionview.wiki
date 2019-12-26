@@ -24,7 +24,7 @@ ubuntu 16.04，php7.0，root用户为例
 ## step 3
 下载程序：  
 >cd /var/www/  
->git clone https://github.com/asqx/actionview.git actionview  
+>git clone https://github.com/lxerxa/actionview.git actionview  
   
 安装依赖：  
 >cd actionview  
