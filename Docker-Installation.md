@@ -1,6 +1,6 @@
 ### 1 安装docker 和 docker-compose
 ### 2 下载代码
->git clone https://github.com/lxerxa/actionview.git actionview
+>git clone https://github.com/asqx/actionview.git actionview
 ### 3 启动容器
 >cd actionview/docker  
 >mkdir data && mkdir data/db && mkdir data/uploads  
