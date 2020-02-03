@@ -50,7 +50,6 @@ server {
 
     root /var/www/actionview/public;
 
-    # Add index.php to the list if you are using PHP
     index index.html index.htm index.nginx-debian.html;
 
     server_name localhost;
