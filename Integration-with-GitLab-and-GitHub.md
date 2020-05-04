@@ -3,8 +3,8 @@
 
 ## 配置webhook 
 >在GitLab或GitHub侧配置webhook。  
->GitLab url: http://xxxxx/api/webhook/gitlab/project/{project_key}   
->GitHub url: http://xxxxx/api/webhook/github/project/{project_key}  
+>GitLab url: http://xxxxx/actionview/api/webhook/gitlab/project/{project_key}   
+>GitHub url: http://xxxxx/actionview/api/webhook/github/project/{project_key}  
 
 >trigger请选择Push events。  
 
