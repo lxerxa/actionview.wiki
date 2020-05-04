@@ -48,6 +48,7 @@ ubuntu 16.04，php7.0，root用户为例
 配置Apache：  
 > DocumentRoot /var/www/actionview/public  
 
+> Alias /actionview /var/www/actionview/public  
 > &lt;Directory /var/www/actionview/public&gt;  
 > &emsp;Options FollowSymLinks  
 > &emsp;Order deny,allow  
@@ -61,7 +62,7 @@ ubuntu 16.04，php7.0，root用户为例
 >service apache2 start  
 ## step 4
 安装完成，祝好运！  
-访问系统: http://xxx.xxx.xxx.xxx, 管理员登录: user: admin@action.view, password: actionview  
+访问系统: http://xxx.xxx.xxx.xxx/actionview, 管理员登录: user: admin@action.view, password: actionview  
 ## step 5
 先不要着急，再做最后一步配置，以便能发mail通知、为燃尽图展示提供数据、自动同步LDAP用户数据。  
 
