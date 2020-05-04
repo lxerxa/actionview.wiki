@@ -55,16 +55,26 @@ server {
 
     server_name localhost;
 
-    client_max_body_size 50M;
+    client_max_body_size 100M;
 
-    if (!-d $request_filename) { rewrite ^(.*)/$ /$1 permanent; }
+    location ^~ /actionview/api {
+        index index.html index.htm index.php;
+        try_files $uri $uri/ /index.php$is_args$args;
+    }
 
-    set $flag 0;
-    if (!-e $request_filename) { set $flag 1; }
-    if ($request_uri ~ ^/api) { set $flag 2; }
+    location ^~ /actionview {
+        add_header Cache-Control 'no-cache, must-revalidate, max-age=0';
+        alias /var/www/actionview/public;
+        index index.html index.htm index.php;
+        try_files $uri $uri/ /index.html$is_args$args;
+    }
 
-    if ($flag = 1) { rewrite ^(.*)$ /index.html break; }
-    if ($flag = 2) { rewrite ^ /index.php break; }
+    location / {
+       add_header Cache-Control 'no-cache, must-revalidate, max-age=0';
+       alias /var/www/actionview/public;
+       index index.html index.htm index.php;
+       try_files $uri $uri/ /index.html$is_args$args;
+    }
 
     location ~ /\.ht {
         deny all;
@@ -88,7 +98,7 @@ server {
 >service nginx start  
 ## step 4
 安装完成，祝好运！  
-访问系统: http://xxx.xxx.xxx.xxx, 管理员登录: user: admin@action.view, password: actionview  
+访问系统: http://xxx.xxx.xxx.xxx/actionview, 管理员登录: user: admin@action.view, password: actionview  
 ## step 5
 先不要着急，再做最后一步配置，以便能发mail通知、为燃尽图展示提供数据、自动同步LDAP用户数据。  
 
