@@ -51,8 +51,6 @@ server {
 
     root /var/www/actionview/public;
 
-    index index.html index.htm index.nginx-debian.html;
-
     server_name localhost;
 
     client_max_body_size 100M;
@@ -64,14 +62,13 @@ server {
 
     location ^~ /actionview {
         add_header Cache-Control 'no-cache, must-revalidate, max-age=0';
-        alias /var/www/actionview/public;
+        alias /var/www/actionview/public/;
         index index.html index.htm index.php;
         try_files $uri $uri/ /index.html$is_args$args;
     }
 
     location / {
        add_header Cache-Control 'no-cache, must-revalidate, max-age=0';
-       alias /var/www/actionview/public;
        index index.html index.htm index.php;
        try_files $uri $uri/ /index.html$is_args$args;
     }
