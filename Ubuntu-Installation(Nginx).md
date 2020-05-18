@@ -70,7 +70,6 @@ server {
     location / {
        add_header Cache-Control 'no-cache, must-revalidate, max-age=0';
        index index.html index.htm index.php;
-       try_files $uri $uri/ /index.html$is_args$args;
     }
 
     location ~ /\.ht {
