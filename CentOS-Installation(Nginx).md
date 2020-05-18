@@ -55,7 +55,6 @@ server {
     client_max_body_size 100M;
 
     location ^~ /actionview/api {
-        index index.html index.htm index.php;
         try_files $uri $uri/ /index.php$is_args$args;
     }
 
