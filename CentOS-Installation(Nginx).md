@@ -55,12 +55,14 @@ server {
     client_max_body_size 100M;
 
     location ^~ /actionview/api {
+        index index.html index.htm index.php;
         try_files $uri $uri/ /index.php$is_args$args;
     }
 
     location ^~ /actionview {
         add_header Cache-Control 'no-cache, must-revalidate, max-age=0';
         alias /var/www/actionview/public/;
+        index index.html index.htm index.php;
         try_files $uri $uri/ /index.html$is_args$args;
     }
 
