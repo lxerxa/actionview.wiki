@@ -74,5 +74,8 @@
 > Q: _firefox看板拖拽问题时被挂起了_  
 > A: 请升级firefox为最新版，firefox 62已解决此问题。
 
-> Q: _CentOS 安装完后，访问Api有时会报如下错误msg：Server at {$ip}:27017 reports wire version 2, but this version of libmongoc requires at least 3 (MongoDB 3.0)  
-> A: 安装mongodb 3.0以上版本即可。  
+> Q: CentOS 安装完后，访问Api有时会报如下错误msg：Server at {$ip}:27017 reports wire version 2, but this version of libmongoc requires at least 3 (MongoDB 3.0)  
+> A: 安装mongodb 3.0以上版本即可，可参考Wiki。  
+
+> Q: CentOS 安装完后，api访问报错，查看日志发现Log写入报错  
+> A: 查看SELinux状态，如果开启状态，请将其关闭。  
