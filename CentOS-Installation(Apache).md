@@ -10,8 +10,21 @@ CentOS 7.5.1804，php7.0，root用户为例
 安装php以及相关组件。php建议安装7.0
 >yum -y install php70w php70w-mbstring php70w-gd php70w-mcrypt php70w-curl php70w-dom php70w-ldap php70w-pecl-mongodb php70w-mysql  
 ## step 2
-安装mongodb(>=3.0)：  
->yum -y install mongodb mongodb-server  
+安装mongodb(>=3.0)，3.4版本安装可参考如下： 
+ 
+>vi /etc/yum.repos.d/mongodb-org-3.4.repo  
+
+然后复制下面配置,保存退出  
+
+```
+[mongodb-org-3.4]
+name=MongoDB Repository
+baseurl=https://repo.mongodb.org/yum/redhat/$releasever/mongodb-org/3.4/x86_64/
+gpgcheck=1
+enabled=1
+gpgkey=https://www.mongodb.org/static/pgp/server-3.4.asc  
+```
+>yum -y install mongodb-org  
 
 启动mongodb：  
 >service mongod start
