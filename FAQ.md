@@ -82,3 +82,6 @@
 
 > Q: 怎么备份ActionView DB的数据  
 > A: 服务器执行命令：mongodump -h localhost -u actionview -p -d actionviewdb，输入密码后可看到导出DB数据的文件夹（dump）。  
+
+> Q: docker部署的actionview数据是存放在哪里  
+> A: DB数据：/data/db，文件：/data/upload。 
