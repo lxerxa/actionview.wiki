@@ -79,3 +79,6 @@
 
 > Q: CentOS 安装完后，api访问报错，查看日志发现Log写入报错  
 > A: 查看SELinux状态，如果开启状态，请将其关闭。  
+
+> Q: 怎么备份ActionView DB的数据  
+> A: 服务器执行命令：mongodump -h localhost -u actionview -p -d actionviewdb，输入密码后可看到导出DB数据的文件夹（dump）。  
