@@ -85,3 +85,6 @@
 
 > Q: docker部署的actionview数据是存放在哪里  
 > A: DB数据：/data/db，文件：/data/upload。 
+
+> Q: docker部署是否可以做生产用  
+> A: 不建议，生产环境最好自己部署。 
